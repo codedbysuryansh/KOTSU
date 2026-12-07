@@ -74,13 +74,6 @@ Extra tabs: **Ask** (KOTSU changes one thing about the master's stroke and asks 
 each はい/いいえ moves the edge of the range), **Drill** (pick the master's stroke from a near-miss),
 **Transcripts** (find corrections in a real OJT video transcript), **Robot** (simulated replay).
 
-## 4. Honesty rules for the pitch
-
-- `--seed` data and `tools/simulate.py` are **synthetic**. Their masters are named "(synthetic)".
-  Reset (Setup → Reset everything…) before showing live numbers.
-- `examples/example_transcript_synthetic.txt` is synthetic. Show a real transcript in the pitch.
-- The pilot is a pilot: say the n out loud.
-
 ## 5. Tools
 
 ```bash
